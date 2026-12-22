@@ -3,7 +3,7 @@ Contributors: patrickkivits
 Donate link: https://bunq.me/patrickkivits
 Tags: woocommerce, payment gateway, bunq, ideal, bancontact
 Requires at least: 5.9
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 8.1
 Stable tag: 2.3.0
 License: GPLv2 or later
